@@ -1,0 +1,10 @@
+# Keep passwords and sensitive data out of GitHub
+load_csv.py
+weekly_report.py
+
+# Don't upload data files
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
